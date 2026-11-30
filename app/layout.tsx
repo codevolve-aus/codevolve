@@ -18,36 +18,33 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://codevolve.com.au"),
   title: {
-    default: "CodeVolve — Evolve Into an Industry-Ready Developer",
-    template: "%s · CodeVolve",
+    default: "Codevolve — WhatsApp Automation, AI Agents & Workflows",
+    template: "%s · Codevolve",
   },
   description:
-    "CodeVolve is the IT training track for school students and college grads. Learn to code alongside school, ship real projects with industry mentors, and evolve — init, commit, merge, deploy — into an industry-ready engineer.",
+    "Codevolve builds WhatsApp automation, AI support agents and connected business workflows. Talk to us about automating orders, appointments and customer support.",
   keywords: [
-    "IT training",
-    "coding for school students",
-    "college grad tech bootcamp",
-    "learn to code",
-    "industry ready",
-    "software engineering career",
-    "CodeVolve",
+    "WhatsApp automation",
+    "WhatsApp Business Platform",
+    "AI support agents",
+    "business workflow automation",
+    "AI automation Australia",
+    "Codevolve",
   ],
   icons: {
     icon: "/icon.svg",
     shortcut: "/icon.svg",
   },
   openGraph: {
-    title: "CodeVolve — Evolve Into an Industry-Ready Developer",
-    description:
-      "The IT training track for school students & college grads. init → commit → merge → deploy your career.",
+    title: "Codevolve — Make work flow.",
+    description: "WhatsApp automation, AI agents and intelligent workflows for your business.",
     type: "website",
-    siteName: "CodeVolve",
+    siteName: "Codevolve",
   },
   twitter: {
     card: "summary_large_image",
-    title: "CodeVolve — Evolve Into an Industry-Ready Developer",
-    description:
-      "The IT training track for school students & college grads. init → commit → merge → deploy your career.",
+    title: "Codevolve — Make work flow.",
+    description: "WhatsApp automation, AI agents and intelligent workflows for your business.",
   },
 };
 
@@ -58,7 +55,7 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="en"
+      lang="en-AU"
       className={`dark ${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-background text-foreground">

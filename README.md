@@ -1,8 +1,11 @@
-# CodeVolve
+# Codevolve
 
-An IT training platform for school students and college grads — learn to code alongside school,
-ship real projects with industry mentors, and evolve through four stages modeled on the git
-workflow: **init → commit → merge → deploy**.
+The Codevolve website (codevolve.com.au): WhatsApp automation, AI support agents and connected
+business workflows. The public site is a single page at `/`.
+
+The repository also still contains the CodeVolve student app (dashboard, admin CMS) from the
+earlier IT-training product. Its public marketing pages have been retired and redirect to `/`
+(see `next.config.ts`).
 
 Built on Next.js 16 (App Router, Cache Components/PPR), Clerk auth, and Neon Postgres via Drizzle.
 
@@ -47,7 +50,9 @@ instead of going back to the Clerk Dashboard.
 
 ## Project structure
 
-- `app/(marketing)/` — public site (home, tracks, how-it-works, mentors, pricing, legal, etc.)
+- `app/(site)/` — the public one-page site; its light theme lives in `app/(site)/site.css`, scoped
+  under `.cv-site` so it doesn't affect the dark dashboard/admin UI. Components are in
+  `components/site/`.
 - `app/dashboard/` — authenticated student app (progress, lesson viewer, profile, settings)
 - `app/admin/` — admin-only CMS: tracks/modules/lessons, mentors, testimonials, student roster
   (gated by `lib/admin.ts`'s `verifyAdmin()`, checking Clerk `publicMetadata.role === "admin"`)
@@ -66,8 +71,6 @@ instead of going back to the Clerk Dashboard.
 
 ## Notes for whoever picks this up next
 
-- `/privacy`, `/terms`, `/delete-account` policies are **drafts** and need legal review before
-  real student data is collected — see the in-page notices.
 - Seed mentor profiles and testimonials (`src/db/seed-data.ts`) are illustrative placeholders,
   not real people — edit them from `/admin` (or re-seed) before launch.
 - An AI-powered coding mentor (hint-only chat on lesson pages, via the AI SDK) is a natural next
