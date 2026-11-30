@@ -5,7 +5,7 @@ import { cn } from "@/lib/utils";
 import EvolutionBadge from "@/components/dashboard/EvolutionBadge";
 import CommitTimeline from "@/components/dashboard/CommitTimeline";
 import DbNotConfigured from "@/components/dashboard/DbNotConfigured";
-import TrackCard from "@/components/marketing/TrackCard";
+import TrackCard from "@/components/dashboard/TrackCard";
 import { getCurrentUserDTO, getDashboardSummary, isDbConfigured } from "@/lib/dal";
 import { evolutionFromXp } from "@/lib/xp";
 import { getAllTracks } from "@/lib/content";
@@ -39,9 +39,6 @@ export default async function DashboardPage() {
       <section>
         <div className="flex items-center justify-between">
           <h2 className="text-lg font-semibold text-foreground">Your tracks</h2>
-          <Link href="/tracks" className="text-sm text-primary hover:underline">
-            Browse all tracks →
-          </Link>
         </div>
 
         {summary && summary.enrolledTracks.length > 0 ? (

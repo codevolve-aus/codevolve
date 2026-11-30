@@ -3,10 +3,11 @@ import { Badge } from "@/components/ui/badge";
 import type { Track } from "@/lib/content";
 import { trackLessonCount } from "@/lib/content";
 
+/** A track summary card linking to its dashboard page (enrolment and lessons). */
 export default function TrackCard({ track }: { track: Track }) {
   return (
     <Link
-      href={`/tracks/${track.slug}`}
+      href={`/dashboard/tracks/${track.slug}`}
       className="group relative flex flex-col overflow-hidden rounded-xl border border-border bg-card p-6 transition-colors hover:border-primary/40"
     >
       <div
