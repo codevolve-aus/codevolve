@@ -115,9 +115,25 @@ function HeroGraph() {
   );
 }
 
+/** Organisation details for search engines and business verification (schema.org). */
+const organizationJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: "Codevolve",
+  legalName: "Codevolve Pty Ltd",
+  url: "https://codevolve.com.au/",
+  email: CONTACT_EMAIL,
+  telephone: CONTACT_PHONE_HREF.replace("tel:", ""),
+  address: { "@type": "PostalAddress", addressCountry: "AU" },
+};
+
 export default function Home() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
+      />
       <SiteNav />
 
       <main id="main">
@@ -228,7 +244,8 @@ export default function Home() {
             <span className="mono">04 / About Codevolve</span>
             <h2>Technology with a purpose.</h2>
             <p>
-              Codevolve is an AI and automation business focused on practical software solutions. We help
+              Codevolve Pty Ltd is an Australian AI and automation business focused on practical software
+              solutions. We help
               businesses explore and implement WhatsApp automation, AI support agents and workflows that
               connect their everyday tools.
             </p>
@@ -270,6 +287,7 @@ export default function Home() {
                 <br />
                 Connected business workflows.
               </p>
+              <p className="legal-name">Codevolve Pty Ltd</p>
             </div>
             <div className="foot-col">
               <h3>Explore</h3>
@@ -278,7 +296,8 @@ export default function Home() {
               <a href="#about">About Codevolve</a>
               <InfoDialog label="Website privacy notice" title="Website privacy notice">
                 <p>
-                  This landing page provides information about Codevolve&apos;s services. It does not include
+                  This website is operated by Codevolve Pty Ltd (“Codevolve”). It provides information
+                  about Codevolve&apos;s services. It does not include
                   analytics trackers, advertising cookies or a server-side enquiry form.
                 </p>
                 <p>
@@ -310,7 +329,7 @@ export default function Home() {
           </div>
           <div className="foot-bottom">
             <span>
-              © <CopyrightYear /> Codevolve.
+              © <CopyrightYear /> Codevolve Pty Ltd. All rights reserved.
             </span>
             <span>Independent automation services. Not affiliated with or endorsed by Meta.</span>
           </div>
