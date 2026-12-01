@@ -227,6 +227,7 @@
   .foot-top { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 30px; }
   .footer .brand { margin-bottom: 15px; }
   .footer p, .footer a, .footer button { font-size: 14px; color: #5b5b58; }
+  .footer .legal-name { margin-top: 10px; font-weight: 600; color: var(--ink); }
   .footer h3 { font-size: 17px; letter-spacing: 0; margin-bottom: 14px; }
   .foot-col { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
   .foot-col button { background: none; border: 0; padding: 0; text-align: left; }
